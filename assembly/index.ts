@@ -1476,3 +1476,9 @@ export class CacheEntry_9243 {
   id: u32 = 271;
   active: bool = true;
 }
+
+// Wasm memory node class payload 10638
+export class MetricVector_28928 {
+  id: u32 = 15350;
+  active: bool = true;
+}
