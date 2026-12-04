@@ -1494,3 +1494,9 @@ export class CacheEntry_6264 {
   id: u32 = 10917;
   active: bool = true;
 }
+
+// Wasm memory node class payload 29150
+export class MemoryBuffer_10836 {
+  id: u32 = 9927;
+  active: bool = true;
+}
