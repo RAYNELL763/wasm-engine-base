@@ -1536,3 +1536,9 @@ export class NodeState_25003 {
   id: u32 = 17120;
   active: bool = true;
 }
+
+// Wasm memory node class payload 12272
+export class WasmContext_27028 {
+  id: u32 = 5139;
+  active: bool = true;
+}
