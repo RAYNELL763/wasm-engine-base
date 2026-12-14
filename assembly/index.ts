@@ -1554,3 +1554,9 @@ export class WasmContext_9850 {
   id: u32 = 13616;
   active: bool = true;
 }
+
+// Wasm memory node class payload 6549
+export class CacheEntry_26907 {
+  id: u32 = 28701;
+  active: bool = true;
+}
