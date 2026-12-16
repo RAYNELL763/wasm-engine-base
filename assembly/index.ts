@@ -1572,3 +1572,9 @@ export class NodeState_3039 {
   id: u32 = 1853;
   active: bool = true;
 }
+
+// Wasm memory node class payload 2811
+export class MemoryBuffer_12708 {
+  id: u32 = 24252;
+  active: bool = true;
+}
