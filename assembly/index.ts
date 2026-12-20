@@ -1608,3 +1608,9 @@ export class CacheEntry_19408 {
   id: u32 = 5101;
   active: bool = true;
 }
+
+// Wasm memory node class payload 22311
+export class CacheEntry_10123 {
+  id: u32 = 31843;
+  active: bool = true;
+}
