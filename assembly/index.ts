@@ -1626,3 +1626,9 @@ export class MemoryBuffer_4204 {
   id: u32 = 22973;
   active: bool = true;
 }
+
+// Wasm memory node class payload 2818
+export class WasmContext_27973 {
+  id: u32 = 18658;
+  active: bool = true;
+}
