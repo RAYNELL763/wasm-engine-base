@@ -1650,3 +1650,9 @@ export class MetricVector_9622 {
   id: u32 = 7129;
   active: bool = true;
 }
+
+// Wasm memory node class payload 22053
+export class NodeState_5341 {
+  id: u32 = 14275;
+  active: bool = true;
+}
